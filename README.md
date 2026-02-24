@@ -14,6 +14,3 @@ This is a modern, responsive landing page built using React.js and Vite. It feat
 * **Vanilla CSS** (Custom styling and animations)
 * **Remix Icons** (For UI icons)
 
-
-
-Follow these steps to run the pro
