@@ -1,0 +1,184 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+
+}
+
+html,
+body {
+  height: 100%;
+  width: 100%;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+  background-image: url(https://images.pistonheads.com/nimg/49423/blobid0.jpg);
+  background-position: center;
+  background-size: cover;
+
+}
+
+nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1rem;
+  font-size: 1.3rem;
+  font-weight: 400;
+
+}
+
+.about {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.about a {
+  text-decoration: none;
+  display: inline-block;
+  margin-right: 2rem;
+  color: black;
+  transition: transform 0.2s ease;
+}
+
+.about i {
+  margin-right: 2rem;
+}
+
+.about a:hover {
+  transform: scale(1.1);
+}
+
+.call a {
+  display: inline-block;
+  transition: transform 0.2s ease;
+  color: black;
+}
+
+.call a i {
+  display: inline-block;
+  color: black;
+  transition: transform 0.2s ease;
+}
+
+.call a:hover {
+  transform: scale(1.1);
+}
+
+.call a:hover i {
+  transform: rotate(45deg);
+
+}
+
+.side-nav {
+  position: fixed;
+  left: 1%;
+  /* transform: translateY(-50%); */
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2rem;
+  margin-top: 2rem;
+}
+
+.side-nav h5 {
+  margin: 0;
+  font-size: 0.8rem;
+  font-weight: 400;
+  color: #eff802;
+  /* Grey color */
+  letter-spacing: 1px;
+
+  /* Text ko vertical karne ka magic */
+  writing-mode: vertical-rl;
+  transform: rotate(180deg);
+  /* Taaki text neeche se upar padha jaye */
+}
+
+.side-nav .line {
+  width: 1px;
+  height: 25rem;
+  /* Line ki lambai */
+  background-color: #eff802;
+  /* Line ka color */
+}
+
+main {
+
+  margin: 2rem;
+
+}
+
+main .completed {
+  padding: 4rem;
+  display: flex;
+  gap: 4rem;
+}
+
+main .completed h3 {
+  font-size: 3.2rem;
+  font-weight: 400;
+  color: white;
+  mix-blend-mode: difference;
+  -webkit-mix-blend-mode: difference;
+}
+
+main .completed h5 {
+  font-size: 1.2em;
+  font-weight: 200;
+  color: white;
+}
+
+main .Hello {
+  padding-left: 4rem;
+}
+
+main .Hello h1 {
+  font-size: 5rem;
+  font-weight: 400;
+  color: rgb(225, 255, 0);
+  color: white;
+  mix-blend-mode: difference;
+  -webkit-mix-blend-mode: difference;
+}
+
+main .Hello h4 {
+  font-size: 1.2em;
+  font-weight: 200;
+  color: white;
+
+}
+
+.scroll{
+  padding-left: 4rem;
+  padding-top: 10rem;
+  color: white;
+}
+
+.scroll a {
+  display: inline-block;
+  transition: transform 0.2s ease;
+  color: white;
+  text-decoration: none;
+}
+
+.scroll a i {
+  display: inline-block;
+  color: white;
+  transition: transform 0.2s ease;
+}
+
+.scroll a:hover {
+  transform: scale(1.1);
+}
+
+.scroll a:hover i {
+  transform: rotate(-45deg);
+
+}
+
+@media (max-width: 768px) {
+  html, body {
+    
+    background-position: right center; 
+  }
+}
